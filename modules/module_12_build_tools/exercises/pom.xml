@@ -1,0 +1,11 @@
+<!-- TODO: Fill in the dependencies section -->
+<project>
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.example</groupId>
+    <artifactId>my-app</artifactId>
+    <version>1.0</version>
+
+    <dependencies>
+        <!-- Add JUnit 5 here -->
+    </dependencies>
+</project>
